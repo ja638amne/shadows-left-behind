@@ -1,0 +1,6 @@
+# Bundled Windows Python runtime - shipped in the Release ZIP, not in source
+runtime/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
